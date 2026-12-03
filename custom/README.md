@@ -23,9 +23,9 @@ ln -s ~/dev/colors/favorites/neon.properties ~/.termux/colors.properties'
 
 ## Color Scheme
 
-No. | Name | Hex #
--------|-----|----
-- | Foreground  | `#ffe0c3`
+ No. | Name | Hex #
+--:|:-----:|:----
+16 | Foregaround  | `#ffe0c3`
 - | Cursor  |`#2E3B68`
 - | Background | `#0A0D12`
 0 | Black | `#313336`
@@ -56,24 +56,13 @@ I so far have had good luck starting with root loops and then finishing schemes 
 
 ### If using one of the above
 
-Export in: 
+Export in:
 
-- `termite` format 
+- `termite` format
 - `kitty` is the next closest
 
 ## Credits
 
 - __Author:__ [Brenton Holiday](8rents@gmail.com)
-- __GitHub:__ [8rents/neon](https://github.com/8rents/neon)
+- __GitHub:__ [8rents/neon](https://github.com/8rents/colors/neon)
 
-## Dark Color Schemes
-
-Dark color schemes are prefixed with `dark.`
-
-### 2blu
-
-### 2cyan
-### astromoose
-### hybrid
-### neon
-### dawn
